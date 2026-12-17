@@ -102,8 +102,41 @@ public class User {
         }
 
 
+            //
+            //     public void checkout(){
+            //// ك
+            //     }
 
-     public void checkout(){
 
-     }
-}
+            public void checkout() {
+                for (int i = 0; i < cartCount; i++) {
+
+                    if (shoppingCart[i] instanceof Book) {
+
+                        Book book = (Book) shoppingCart[i];
+
+                        book.purchase(this);
+
+                    } else {
+
+                        for (int j = 0; j < purchaseMediaList.length; j++) {
+
+                            if (purchaseMediaList[j] == null) {
+
+                                purchaseMediaList[j] = shoppingCart[i];
+
+                                break;
+                            }
+                        }
+                    }
+
+                    shoppingCart[i] = null;
+                }
+
+                cartCount = 0;
+
+            }
+
+
+
+            }

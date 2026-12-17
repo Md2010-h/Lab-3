@@ -7,10 +7,10 @@ public class Store {
         private int mediaCount = 0;
 
 
-
-    public void setMedia(Media[] media) {
-        this.media = media;
-    }
+//
+//    public void setMedia(Media[] media) {
+//        this.media = media;
+//    }
 
 
 
@@ -55,9 +55,27 @@ public class Store {
         return media;
     }
 
+    // اضافة ميثود سيرش بوك مكانها هنا فقط
 
 
+    public Book searchBook(String title){
 
+
+        for(int i = 0; i < mediaCount; i++){
+
+            if(media[i] instanceof Book){
+
+                if(media[i].getTitle().equalsIgnoreCase(title)){
+
+                    return (Book) media[i];
+
+                }
+            }
+        }
+
+        return null;
+
+    }
 
 
 

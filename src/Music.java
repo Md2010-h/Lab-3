@@ -52,7 +52,7 @@ public class Music extends Media{
     }
 
 
-
+    // comment
     public List<Music> generatePlaylist(List<Music> musicCatalog){
 
         ArrayList<Music> similarMusic = new ArrayList<>();

@@ -36,12 +36,30 @@ public class Book extends Media{
 
     }
 
+        // comment
+    //    public void setReview(Review[] review){
+    //
+    //// ك
+    //
+    //    }
+    //
+        public void setReview(Review[] review) {
+            reviewCount = 0;
+            this.review = new Review[5];
 
-    public void setReview(Review[] review){
+            for (int i = 0; i < review.length; i++) {
+
+                if (review[i] != null && reviewCount < 5) {
+
+                    this.review[reviewCount] = review[i];
+                    reviewCount++;
+
+                }
+            }
+        }
 
 
 
-    }
 
     public Review[] getReview(){
         return review;
@@ -85,10 +103,8 @@ public class Book extends Media{
                     return bestSeller;
                     }
 
+        // comment
 
-            public Book searchBook(String title){
-                return null;
-            }
 
 
 
